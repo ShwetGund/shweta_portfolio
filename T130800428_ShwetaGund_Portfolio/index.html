@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shweta Gund - Full Stack Developer Portfolio</title>
+    <meta name="description"
+    content="Shweta Gund - Final-year IT undergraduate specializing in full-stack development, mobile app development, and modern web technologies">
+    <meta name="keywords"
+    content="Shweta Gund, Full Stack Developer, React Native, Java, Python, JavaScript, Firebase, Web Development">
+    <meta name="author" content="Shweta Gund">
+
+    <!-- Preload critical resources -->
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="preload" href="script.js" as="script">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="advanced-styles.css">
+    <link rel="stylesheet" href="fixes.css">
+
+
+    <!-- Enhanced Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Enhanced Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Particle.js for background effects -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+    <!-- GSAP for advanced animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Typed.js for typing animation -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <!-- Three.js for 3D effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- Custom favicon -->
+    <link rel="icon" type="image/x-icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💼</text></svg>">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="loader-logo">
+                <div class="logo-text">
+                    <span class="logo-letter">P</span>
+                    <span class="logo-letter">O</span>
+                    <span class="logo-letter">R</span>
+                    <span class="logo-letter">T</span>
+                    <span class="logo-letter">F</span>
+                    <span class="logo-letter">O</span>
+                    <span class="logo-letter">L</span>
+                    <span class="logo-letter">I</span>
+                    <span class="logo-letter">O</span>
+                </div>
+            </div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+            <div class="loading-text">Loading Experience...</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">
+                    <span class="logo-text">Portfolio</span>
+                </a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+                <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+                <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn-download" id="download-cv">
+                    <span>Download Resume</span>
+                </button>
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-greeting">
+                        <span class="greeting-text">Hello, I'm</span>
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="name-text">Shweta Gund</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        <span class="role-text">Full Stack Developer</span>
+                    </h2>
+                    <p class="hero-description">
+                        Final-year IT undergraduate passionate about creating scalable web applications and mobile
+                        solutions.
+                        Experienced in MERN stack, React Native, and modern development technologies.
+                    </p>
+
+                    <!-- Simple Stats
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">25+</div>
+                            <div class="stat-label">Web Pages</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">3</div>
+                            <div class="stat-label">Projects</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">8.86</div>
+                            <div class="stat-label">SGPA</div>
+                        </div>
+                    </div> -->
+
+                    <!-- Action Buttons -->
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            View My Work
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            Get In Touch
+                        </a>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="hero-social">
+                        <a href="https://www.linkedin.com/in/shweta-gund" class="social-link" target="_blank">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/Shweta-Gund" class="social-link" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://twitter.com/shweta_gund" class="social-link" target="_blank">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="mailto:shwetagund@email.com" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="profile-card">
+                        <!-- <div class="profile-photo">
+                            <img src="https://via.placeholder.com/300x300/6366f1/ffffff?text=Rushikesh"
+                                alt="Shweta Gund">
+                        </div> -->
+                        <div class="profile-info">
+                            <h3>Shweta Gund</h3>
+                            <p>Full Stack Developer</p>
+                            <div class="status-badge">
+                                <div class="status-dot"></div>
+                                <span>Available for work</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Simple scroll indicator -->
+        <div class="scroll-indicator">
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-description">
+                        I'm a passionate Full Stack Developer and final-year Information Technology undergraduate
+                        at JSPM's Jayawantrao Sawant College of Engineering, Pune. With hands-on experience in
+                        full-stack development and mobile app development, I specialize in creating scalable,
+                        maintainable solutions using modern technologies.
+                        <br><br>
+                        My expertise spans across Java, Python, JavaScript, React Native, and Firebase. I've
+                        successfully designed and deployed 25+ responsive web pages and 5+ landing websites
+                        during my internship at Talentronaut Technologies. Currently, I'm exploring MySQL and
+                        WordPress development to build scalable CMS solutions.
+                        <br><br>
+                        <strong>Education:</strong> Information Technology Undergraduate (SGPA: 8.86/10)<br>
+                        <strong>Certifications:</strong> Google Foundations of Cybersecurity, HackerRank SQL
+                        (Advanced)<br>
+                        <strong>Leadership:</strong> Treasurer of College Student Council, managing ₹4.5 lakh+ budget
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3>25+</h3>
+                            <p>Web Pages Built</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>8.86</h3>
+                            <p>SGPA (Third Year)</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>3000+</h3>
+                            <p>Students Impacted</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/personal.png"
+                        alt="Shweta Gund - Professional Photo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-tag">Technical Expertise</div>
+                <h2 class="section-title">Skills & Technologies</h2>
+                <p class="section-description">
+                    My comprehensive technical skill set across various technologies
+                </p>
+            </div>
+
+            <div class="skills-content">
+                <!-- Interactive Skills Radar -->
+                <div class="skills-radar" data-aos="fade-right">
+                    <canvas id="skills-chart"></canvas>
+                    <div class="radar-center">
+                        <div class="radar-text">Technical</div>
+                        <div class="radar-subtext">Skills</div>
+                    </div>
+                </div>
+
+                <div class="skills-grid" data-aos="fade-left">
+                    <!-- Programming Languages -->
+                    <div class="skill-category" data-category="languages">
+                        <div class="category-header">
+                            <h3>Programming Languages</h3>
+                            <span class="category-icon"><i class="fas fa-code"></i></span>
+                        </div>
+                        <div class="skill-items">
+                            <div class="skill-item" data-skill="90">
+                                <div class="skill-info">
+                                    <i class="devicon-java-plain colored"></i>
+                                    <span>Core Java</span>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-skill="85">
+                                <div class="skill-info">
+                                    <i class="devicon-javascript-plain colored"></i>
+                                    <span>JavaScript</span>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-skill="80">
+                                <div class="skill-info">
+                                    <i class="devicon-python-plain colored"></i>
+                                    <span>Python</span>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-skill="75">
+                                <div class="skill-info">
+                                    <i class="devicon-typescript-plain colored"></i>
+                                    <span>TypeScript</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Web Technologies -->
+                    <div class="skill-category" data-category="web">
+                        <div class="category-header">
+                            <h3>Web Technologies</h3>
+                            <span class="category-icon"><i class="fas fa-globe"></i></span>
+                        </div>
+                        <div class="skill-items">
+                            <div class="skill-item" data-skill="88">
+                                <div class="skill-info">
+                                    <i class="devicon-react-original colored"></i>
+                                    <span>React.js</span>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-skill="82">
+                                <div class="skill-info">
+                                    <i class="devicon-nodejs-plain colored"></i>
+                                    <span>Node.js</span>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-skill="80">
+                                <div class="skill-info">
+                                    <i class="devicon-express-original colored"></i>
+                                    <span>Express.js</span>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-skill="85">
+                                <div class="skill-info">
+                                    <i class="devicon-tailwindcss-plain colored"></i>
+                                    <span>Tailwind CSS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mobile & Databases -->
+                    <div class="skill-category" data-category="mobile">
+                        <div class="category-header">
+                            <h3>Mobile & Databases</h3>
+                            <span class="category-icon"><i class="fas fa-mobile-alt"></i></span>
+                        </div>
+                        <div class="skill-items">
+                            <div class="skill-item" data-skill="85">
+                                <div class="skill-info">
+                                    <i class="devicon-react-original colored"></i>
+                                    <span>React Native</span>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-skill="78">
+                                <div class="skill-info">
+                                    <i class="devicon-mysql-plain colored"></i>
+                                    <span>MySQL</span>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-skill="80">
+                                <div class="skill-info">
+                                    <i class="devicon-mongodb-plain colored"></i>
+                                    <span>MongoDB</span>
+                                </div>
+                            </div>
+                            <div class="skill-item" data-skill="82">
+                                <div class="skill-info">
+                                    <i class="devicon-firebase-plain colored"></i>
+                                    <span>Firebase</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-tag">Career Path</div>
+                <h2 class="section-title">Professional Experience</h2>
+                <p class="section-description">
+                    My professional journey and achievements
+                </p>
+            </div>
+
+            <div class="timeline" data-aos="fade-up" data-aos-delay="200">
+                <!-- Current Internship -->
+                <div class="timeline-item" data-aos="fade-right" data-aos-delay="300">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">October 2024 - January 2025</div>
+                        <h3>Full Stack Developer Intern</h3>
+                        <h4>Talentronaut Technologies Pvt. Ltd.</h4>
+                        <p>Developed and delivered 25+ responsive web pages and 5+ engaging landing pages using modern
+                            frontend technologies. Collaborated with design and backend teams to implement pixel-perfect
+                            UI/UX designs while gaining hands-on experience in professional web development workflow.
+                        </p>
+                        <div class="timeline-skills">
+                            <span>React.js</span>
+                            <span>MERN Stack</span>
+                            <span>JavaScript</span>
+                            <span>HTML5/CSS3</span>
+                            <span>Firebase</span>
+                            <span>Responsive Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-left" data-aos-delay="520">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">November 2024</div>
+                        <h3>Smart India Hackathon - WizardsMMIV 1652</h3>
+                        <h4>ML Engineer & Web Developer</h4>
+                        <p>Developed an IDP system, automating verification of 10+ document types in Hindi &
+                            English, delivering results in 5 - 6 seconds.</p>
+                        <div class="timeline-skills">
+                            <span>Machine Learning</span>
+                            <span>Web Development</span>
+                            <span>Document Processing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Leadership Role -->
+                <div class="timeline-item" data-aos="fade-right" data-aos-delay="400">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">August 2024</div>
+                        <h3>Treasurer - College Student Council</h3>
+                        <h4>JSPM's Jayawantrao Sawant College of Engineering</h4>
+                        <p>Successfully managing financial operations for a budget of ₹4.5 lakh, overseeing budget
+                            planning, allocation, and expenditure tracking for various college events. Maintaining
+                            transparent financial records and coordinating with different departments.</p>
+                        <div class="timeline-skills">
+                            <span>Financial Management</span>
+                            <span>Leadership</span>
+                            <span>Budget Planning</span>
+                            <span>Team Coordination</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Smart India Hackathons -->
+                <div class="timeline-item" data-aos="fade-left" data-aos-delay="500">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">December 2023</div>
+                        <h3>Smart India Hackathon - Sewer 1368</h3>
+                        <h4>Web Developer</h4>
+                        <p>Designed and developed a web portal that provides a real-time view of data generated by a
+                            hardware device, allowing users to view live statistics.</p>
+                        <div class="timeline-skills">
+                            <span>Web Development</span>
+                            <span>Real-time Data</span>
+                            <span>UI/UX</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="timeline-item" data-aos="fade-right" data-aos-delay="600">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2022 - 2026 (Expected)</div>
+                        <h3>Bachelor of Engineering - Information Technology</h3>
+                        <h4>JSPM's Jayawantrao Sawant College of Engineering, Pune</h4>
+                        <p>Currently maintaining SGPA of 8.86. Active in various technical and leadership activities.
+                            Specializing in full-stack development, mobile app development, and modern web technologies
+                            with
+                            hands-on project experience.</p>
+                        <div class="timeline-skills">
+                            <span>SGPA: 8.86</span>
+                            <span>Full Stack Development</span>
+                            <span>Mobile Development</span>
+                            <span>Leadership</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-tag">My Work</div>
+                <h2 class="section-title">Projects & Portfolio</h2>
+                <p class="section-description">
+                    These aren't just projects - they're stories of my learning and execution.</p>
+            </div>
+
+            <!-- Project Filter -->
+            <div class="project-filters" data-aos="fade-up" data-aos-delay="200">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+            </div>
+
+            <div class="projects-grid" data-aos="fade-up" data-aos-delay="300">
+                <!-- Smart Agri Match Platform -->
+                <div class="project-card" data-category="fullstack mobile" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="project-image">
+                        <img src="images/project1.jpg" alt="Smart Agri Match Platform">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Smart Agri Match Platform</h3>
+                                <p>Full-stack agricultural marketplace</p>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://krushimandi.vercel.app" class="project-link" data-tooltip="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/Shweta-Gund/AgriMatch-Platform" class="project-link"
+                                    data-tooltip="Source Code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <!-- <button class="project-link project-details" data-project="project1" data-tooltip="View Details">
+                                    <i class="fas fa-eye"></i>
+                                </button> -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-type">Full Stack</span>
+                            <span class="project-year">March 2025</span>
+                        </div>
+                        <h3>Smart Agri Match Platform</h3>
+                        <p>A comprehensive agricultural marketplace that connects farmers directly with buyers,
+                            eliminating middlemen. Features real-time crop listings, price negotiations, secure payment
+                            gateway, and location-based matching for efficient agricultural trade.</p>
+                        <div class="project-tech">
+                            <span>React Native</span>
+                            <span>Firebase</span>
+                            <span>Android SDK</span>
+                        </div>
+                        <!-- <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-users"></i>
+                                <span>500+ Users</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-code"></i>
+                                <span>15K+ Lines</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <span>4.8/5 Rating</span>
+                            </div>
+                        </div> -->
+                    </div>
+                </div>
+
+                <!-- Hotel Management System -->
+                <div class="project-card" data-category="fullstack web" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="project-image">
+                        <img src="images/istockphoto-2093530578-612x612.jpg" alt="Hotel Management System">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Hotel Management System</h3>
+                                <p>Comprehensive hotel operations platform</p>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://hotel-managemnt.vercel.app" class="project-link"
+                                    data-tooltip="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/Shweta-Gund/Hotel-Management" class="project-link"
+                                    data-tooltip="Source Code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-type">Full Stack</span>
+                            <span class="project-year">December 2024</span>
+                        </div>
+                        <h3>Hotel Management System</h3>
+                        <p>Complete hotel management solution featuring room booking, customer management, billing
+                            system, and staff administration. Includes real-time availability tracking, automated
+                            check-in/check-out processes, and comprehensive reporting dashboard.</p>
+                        <div class="project-tech">
+                            <span>React.js</span>
+                            <span>MERN stack</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                        <!-- <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-bed"></i>
+                                <span>200+ Bookings</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-chart-line"></i>
+                                <span>95% Efficiency</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <span>4.7/5 Rating</span>
+                            </div>
+                        </div> -->
+                    </div>
+                </div>
+
+                <!-- Online Treasure Hunt System -->
+                <div class="project-card" data-category="web" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="project-image">
+                        <img src="images/project3.jpg" alt="Online Treasure Hunt System">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Online Treasure Hunt System</h3>
+                                <p>Interactive gaming platform</p>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://treasure-hunts.vercel.app" class="project-link"
+                                    data-tooltip="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/Shweta-Gund/Treasure_hunt" class="project-link"
+                                    data-tooltip="Source Code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-type">Web App</span>
+                            <span class="project-year">July 2024</span>
+                        </div>
+                        <h3>Online Treasure Hunt System</h3>
+                        <p>Interactive web-based treasure hunt game with multi-level challenges, real-time leaderboards,
+                            team collaboration features, and progress tracking. Designed for educational institutions
+                            and corporate team-building events.</p>
+                        <div class="project-tech">
+                            <span>ReactJS</span>
+                            <span>JavaScript</span>
+                            <span>HTML5/CSS3</span>
+                            <span>Tailwind CSS</span>
+                        </div>
+                        <!-- <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-gamepad"></i>
+                                <span>1000+ Players</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-trophy"></i>
+                                <span>50+ Teams</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <span>4.5/5 Rating</span>
+                            </div>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button
+            <div class="load-more-container" data-aos="fade-up" data-aos-delay="700">
+                <button class="btn btn-outline magnetic" id="load-more-projects">
+                    <span class="btn-text">Load More Projects</span>
+                    <div class="btn-bg"></div>
+                </button>
+            </div> -->
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>shwetagund@email.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+91 9960081250</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Pune, Maharashtra, India</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/shweta-gund" class="social-link" target="_blank"><i
+                                class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Shweta-Gund" class="social-link" target="_blank"><i
+                                class="fab fa-github"></i></a>
+                        <a href="https://twitter.com/shweta_gund" class="social-link" target="_blank"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="mailto:shwetagund@email.com" class="social-link"><i
+                                class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="817154b7-b594-4b94-85ac-ab7814d64763">
+                    <input type="hidden" name="from_name" value="">
+                    <input type="hidden" name="redirect" value="https://web3forms.com/success">
+
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="6" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main" data-aos="fade-up">
+                    <div class="footer-brand">
+                        <div class="footer-logo">
+                            <span class="logo-text">Shweta Gund</span>
+                        </div>
+                        <p class="footer-description">
+                            Full-stack developer passionate about creating scalable web applications and mobile
+                            solutions.
+                            Available for freelance projects and full-time opportunities.
+                        </p>
+                        <div class="footer-social">
+                            <a href="https://www.linkedin.com/in/shweta-gund" class="social-link"
+                                data-tooltip="LinkedIn" target="_blank">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="https://github.com/Shweta-Gund" class="social-link" data-tooltip="GitHub"
+                                target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://twitter.com/shweta_gund" class="social-link" data-tooltip="Twitter"
+                                target="_blank">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="mailto:shwetagund@email.com" class="social-link" data-tooltip="Email">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="footer-links">
+                        <div class="link-group">
+                            <h4>Quick Links</h4>
+                            <ul>
+                                <li><a href="#about">About Me</a></li>
+                                <li><a href="#skills">Technical Skills</a></li>
+                                <li><a href="#experience">Experience</a></li>
+                                <li><a href="#projects">My Projects</a></li>
+                                <li><a href="#contact">Contact</a></li>
+                            </ul>
+                        </div>
+                        <div class="link-group">
+                            <h4>Technologies</h4>
+                            <ul>
+                                <li><a href="#skills">MERN Stack</a></li>
+                                <li><a href="#skills">React Native</a></li>
+                                <li><a href="#skills">Java Development</a></li>
+                                <li><a href="#skills">Firebase & MongoDB</a></li>
+                            </ul>
+                        </div>
+                        <div class="link-group">
+                            <h4>Projects</h4>
+                            <ul>
+                                <li><a href="https://krushimandi.vercel.app" target="_blank">Smart Agri Platform</a>
+                                </li>
+                                <li><a href="https://hotel-managemnt.vercel.app" target="_blank">Hotel Management</a>
+                                </li>
+                                <li><a href="https://treasure-hunts.vercel.app" target="_blank">Treasure Hunt Game</a>
+                                </li>
+                                <li><a href="https://github.com/Shweta-Gund" target="_blank">View All Projects</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bottom" data-aos="fade-up" data-aos-delay="200">
+                    <div class="footer-copyright">
+                        <p>&copy; <span id="current-year">2025</span> Shweta Gund. All rights reserved.</p>
+                        <p>Made with ❤️ to share my work with the world</p>
+                    </div>
+                    <div class="footer-status">
+                        <div class="availability-status">
+                            <div class="status-dot available"></div>
+                            <span>Available for projects</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Back to Top Button -->
+        <button class="back-to-top" id="back-to-top" data-tooltip="Back to Top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="modal" id="project-modal">
+        <div class="modal-overlay" id="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body" id="modal-body">
+                <!-- Project details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script src="advanced-script.js"></script>
+    <script src="hero-script.js"></script>
+
+    <!-- Google Analytics (Replace with your tracking ID) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'GA_MEASUREMENT_ID');
+    </script>
+</body>
+
+</html>
+
+</html>

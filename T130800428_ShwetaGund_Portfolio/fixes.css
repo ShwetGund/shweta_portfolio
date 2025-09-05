@@ -1,0 +1,138 @@
+/* Custom Fixes for Portfolio */
+
+/* Fix footer alignment */
+.footer-main {
+    display: grid !important;
+    grid-template-columns: 2fr 1fr 1fr 1fr !important;
+    gap: 3rem !important;
+    align-items: start !important;
+    justify-items: start !important;
+}
+
+.link-group {
+    width: 100% !important;
+    text-align: left !important;
+}
+
+.link-group h4 {
+    text-align: left !important;
+}
+
+.link-group ul {
+    text-align: left !important;
+}
+
+/* Simplify navigation */
+.nav-link {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0 !important;
+    font-weight: 500 !important;
+    transition: all 0.3s ease !important;
+}
+
+.nav-link i {
+    display: none !important;
+}
+
+.nav-logo .logo-icon {
+    display: none !important;
+}
+
+.btn-download i {
+    display: none !important;
+}
+
+/* Remove progress bars from programming languages */
+.skill-category[data-category="languages"] .skill-progress {
+    display: none !important;
+}
+
+/* Fix project filtering */
+.project-card {
+    transition: all 0.3s ease, opacity 0.3s ease, transform 0.3s ease !important;
+}
+
+.project-card.filtered-out {
+    opacity: 0 !important;
+    transform: scale(0) !important;
+    pointer-events: none !important;
+    margin: 0 !important;
+    height: 0 !important;
+    overflow: hidden !important;
+}
+
+/* Fix AOS animations for experience section */
+.timeline {
+    opacity: 1 !important;
+}
+
+.timeline-item {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+/* Ensure experience section is visible on scroll */
+.experience {
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.experience .container {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+/* Mobile responsive fixes */
+@media (max-width: 768px) {
+    .footer-main {
+        grid-template-columns: 1fr !important;
+        gap: 2rem !important;
+        text-align: left !important;
+    }
+    
+    .link-group {
+        text-align: left !important;
+    }
+}
+
+/* Custom cursor fixes - hide on mobile */
+@media (max-width: 768px) {
+    .cursor {
+        display: none !important;
+    }
+}
+
+/* Simplify header */
+.navbar {
+    backdrop-filter: blur(20px) !important;
+    background: rgba(255, 255, 255, 0.1) !important;
+}
+
+.nav-container {
+    padding: 1rem 2rem !important;
+}
+
+.nav-logo a {
+    font-weight: 700 !important;
+    font-size: 1.5rem !important;
+}
+
+/* Fix timeline visibility */
+.timeline-item {
+    opacity: 1 !important;
+    transform: translateX(0) !important;
+    animation: none !important;
+}
+
+/* Override AOS for experience section */
+.experience [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition-delay: 0s !important;
+}
+
+/* Ensure consistent spacing */
+.section-header {
+    margin-bottom: 3rem !important;
+}
